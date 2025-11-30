@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>منتجات بن الصاوي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="topbar">
+            <div class="brand">
+                <!-- Logo Placeholder: Using text since image generation failed -->
+                <div class="logo">ب.ص</div>
+                <h1>بن الصاوي</h1>
+            </div>
+            <nav class="desktop">
+                <a href="index.html">الرئيسية</a>
+                <a href="products.html">المنتجات</a>
+                <a href="reviews.html">آراء العملاء</a>
+                <a href="about.html">عنّا</a>
+            </nav>
+            <div class="actions">
+                <div class="search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="ابحث عن منتج...">
+                </div>
+                <button class="cart-btn" id="openCartBtn">
+                    🛒 العربة (<span id="cartCount">0</span>)
+                </button>
+                <button class="theme-btn" id="themeToggle" title="تبديل الوضع">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" style="display:none">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== FILTERS ======== -->
+        <section>
+            <div class="filters">
+                <div class="filter">
+                    <label for="roastFilter" style="font-weight:700;margin-left:8px">فلتر التحميص:</label>
+                    <select id="roastFilter">
+                        <option value="">الكل</option>
+                        <option value="فاتح">فاتح</option>
+                        <option value="متوسط">متوسط</option>
+                        <option value="غامق">غامق</option>
+                    </select>
+                </div>
+
+                <div class="filter">
+                    <label style="font-weight:700;margin-left:8px">فرز:</label>
+                    <select id="sortSelect">
+                        <option value="default">الأحدث</option>
+                        <option value="price-asc">السعر (من الأقل)</option>
+                        <option value="price-desc">السعر (من الأعلى)</option>
+                    </select>
+                </div>
+
+                <div style="flex:1"></div>
+
+                <div class="filter" title="المنتجات المميزة">
+                    <span class="badge">منتجات مختارة</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PRODUCTS ========== -->
+        <section id="products">
+            <div class="section-title">جميع منتجاتنا — اختيارات محلية وعالمية</div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- البطاقة بتتولد من الجافاسكربت -->
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        © 2025 جميع الحقوق محفوظة لـ بن الصاوي — تواصل: <a href="https://wa.me/201026794767">01026794767</a>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/201026794767" class="whatsapp-float" target="_blank" title="تواصل معنا عبر واتساب">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="#fff">
+            <path
+                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.585 1.961.893 3.018.893 3.179 0 5.769-2.587 5.769-5.766.001-3.18-2.588-5.767-5.769-5.767zm.002 10.53c-1.002.001-1.942-.292-2.785-.795l-.2-.119-2.006.526.535-1.956-.13-.206c-.585-.928-.896-1.912-.896-2.98.001-2.629 2.139-4.766 4.768-4.766 2.626.001 4.767 2.139 4.767 4.766.001 2.629-2.139 4.767-4.767 4.767zm2.617-3.571c-.143-.072-.848-.418-.979-.466-.131-.048-.227-.072-.323.072-.096.144-.371.466-.454.562-.084.096-.168.108-.311.036-.144-.072-.604-.223-1.151-.711-.425-.379-.712-.847-.796-.991-.084-.144-.009-.222.063-.293.065-.064.144-.168.216-.252.072-.084.096-.144.144-.24.048-.096.024-.18-.012-.252-.036-.072-.323-.779-.442-1.067-.116-.279-.235-.241-.323-.245-.084-.004-.18-.004-.276-.004s-.252.036-.384.18c-.132.144-.504.492-.504 1.2s.516 1.392.588 1.488c.072.096 1.016 1.552 2.461 2.176.344.149.612.238.823.305.349.11.667.094.916.057.276-.041.848-.347.968-.682.12-.335.12-.622.084-.682-.036-.06-.132-.096-.276-.168z" />
+        </svg>
+    </a>
+
+    <!-- ===== MODAL ===== -->
+    <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-hidden="true">
+        <div class="modal" role="document" aria-labelledby="modalTitle">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+                <h4 id="modalTitle">تفاصيل المنتج</h4>
+                <button class="modal-close" id="closeModalBtn" title="اغلاق">✖</button>
+            </div>
+            <div id="modalContent">
+                <!-- محتوى المودال يتولد بواسطة جافاسكربت -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== MINI CART ===== -->
+    <div class="mini-cart" id="miniCart" style="display:none">
+        🛒 <strong id="miniCartTotal">0</strong> منتج — المجموع: <span id="miniCartPrice">0</span> ج
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
